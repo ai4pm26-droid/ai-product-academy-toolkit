@@ -19,4 +19,6 @@
 
 **Launch:** Begin with a reviewed internal pilot only after scoped evaluation and privacy checks. Set numerical acceptance criteria using actual domain evidence, not a generic percentage.
 
+test 
+
 **Next:** Copy the [PRD](../templates/ai-prd.md), [evaluation scorecard](../templates/evaluation-scorecard.md), and [MVQ template](../templates/minimum-viable-quality.md).
